@@ -1,0 +1,74 @@
+.admin-container {
+  padding: 20px;
+}
+
+.admin-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.admin-card {
+  width: 180px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #1e1e1e;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+.admin-card:hover {
+  transform: scale(1.03);
+}
+
+.admin-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.admin-card-info {
+  padding: 10px;
+  font-size: 0.9rem;
+}
+
+.admin-editor {
+  margin-top: 20px;
+}
+
+.editor-image {
+  position: relative;
+  display: inline-block;
+  cursor: crosshair;
+}
+
+.editor-image img {
+  max-width: 600px;
+  display: block;
+  border-radius: 8px;
+}
+
+.back-btn,
+.approve-btn {
+  margin-top: 15px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.back-btn {
+  background: #333;
+  color: #fff;
+}
+
+.approve-btn {
+  background: #4caf50;
+  color: white;
+  margin-left: 10px;
+}
+.approve-btn:disabled {
+  background: gray;
+  cursor: not-allowed;
+}

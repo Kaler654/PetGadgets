@@ -1,0 +1,160 @@
+.user-profile {
+  max-width: 1200px;
+  width: 90%;
+  margin: 20px auto;
+  padding: 60px 40px;
+  font-family: 'Inter', 'Open-Sans';
+  background-color: rgba(224, 224, 224, 0.3);
+  border-radius: 16px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.05);
+  transition: padding 0.3s ease, margin 0.3s ease;
+}
+
+.user-profile__title {
+  font-size: clamp(24px, 2.5vw, 36px);
+  font-weight: 600;
+  margin-bottom: 40px;
+  text-align: center;
+  color: #111;
+  word-break: break-word;
+}
+
+.user-profile__field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 24px;
+}
+
+.user-profile__label {
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #555;
+}
+
+.user-profile__input {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+  background: #fff;
+  transition: border-color 0.3s ease;
+}
+
+.user-profile__input:focus {
+  border-color: #111;
+  outline: none;
+}
+
+.user-profile__text {
+  font-size: clamp(14px, 1.5vw, 16px);
+  margin: 12px 0;
+  line-height: 1.5;
+  color: #333;
+}
+
+.user-profile__text strong {
+  font-weight: 600;
+  color: #111;
+}
+
+.user-profile__buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.user-profile__button {
+  display: inline-block;
+  background-color: #111;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.user-profile__button:hover {
+  transform: translateY(-2px) scale(1.02);
+  background-color: #000;
+}
+
+.user-profile__button--delete {
+  background-color: transparent;
+  border: 1px solid red;
+  color: red;
+}
+
+.user-profile__button--delete:hover {
+  background-color: rgba(255, 0, 0, 0.05);
+  transform: translateY(-2px) scale(1.02);
+}
+
+/* --- Адаптивность --- */
+@media (max-width: 1200px) {
+  .user-profile {
+    padding: 50px 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .user-profile {
+    padding: 40px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .user-profile {
+    padding: 30px 15px;
+  }
+  .user-profile__title {
+    font-size: 24px;
+  }
+  .user-profile__text {
+    font-size: 14px;
+  }
+  .user-profile__input {
+    font-size: 13px;
+    padding: 8px 10px;
+  }
+  .user-profile__button {
+    font-size: 13px;
+    padding: 8px;
+  }
+}
+
+/* Для больших экранов */
+@media (min-width: 1600px) {
+  .user-profile {
+    max-width: 1400px;
+    padding: 80px 60px;
+  }
+  .user-profile__title {
+    font-size: 42px;
+  }
+  .user-profile__input {
+    font-size: 18px;
+    padding: 16px 20px;
+  }
+  .user-profile__button {
+    font-size: 16px;
+    padding: 14px 28px;
+  }
+}
+
+/* Горизонтальный ряд кнопок на планшетах и десктопах */
+@media (min-width: 768px) {
+  .user-profile__buttons {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px 16px;
+  }
+  .user-profile__buttons .user-profile__button {
+    width: auto;
+  }
+}
